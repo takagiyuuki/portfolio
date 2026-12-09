@@ -19,7 +19,7 @@ export const work: readonly [WorkEntry, ...WorkEntry[]] = [
     title: 'yukit.dev',
     description: 'My portfolio site.',
     tech: ['Astro', 'TypeScript', 'Cloudflare Workers', 'Terraform', 'GitHub Actions'],
-    repo: `${github}/portfolio`,
+    repo: `${github}/yukit.dev`,
   },
   {
     title: 'dotfiles',

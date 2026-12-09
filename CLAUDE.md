@@ -98,7 +98,7 @@ Claude Code は `.claude/rules/` を起動時に自動で読み込む。
 
 ### Issue tracker
 
-Issues and PRDs are tracked as GitHub issues at `takagiyuuki/portfolio` via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues and PRDs are tracked as GitHub issues at `takagiyuuki/yukit.dev` via the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
